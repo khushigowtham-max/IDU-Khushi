@@ -1,7 +1,6 @@
-<!DOCTYPE html>
 <html>
 <head>
-<title>EcoTravel Co.</title>
+<title>EcoTravel Co. By Khushi Gowtham</title>
 
 <style>
 body {
