@@ -165,7 +165,7 @@ Switzerland demonstrates how tourism can be managed sustainably. With efficient 
 <h2>Travel Brochure</h2>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
 <h3>Our Promise</h3>
 <p>
 EcoTravel Co. offers travel experiences that prioritize environmental protection, cultural respect, and community support. Every journey is designed to create lasting memories without causing harm to the destinations visited.
