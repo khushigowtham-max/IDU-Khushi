@@ -102,7 +102,7 @@ img {
 <body>
 
 <header>
-<h1>EcoTravel Co.</h1>
+<h1>EcoTravel Co. By Khushi Gowtham</h1>
 <p>Responsible journeys for a sustainable future</p>
 </header>
 
